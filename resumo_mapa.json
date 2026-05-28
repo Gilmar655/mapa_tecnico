@@ -1,0 +1,31 @@
+{
+  "pontos_validos": 199,
+  "linhas_sem_coordenada_ou_invalidas": 28,
+  "tecnicos": {
+    "Gilmar": 35,
+    "Silvio": 23,
+    "Rogério": 23,
+    "Isaac": 28,
+    "Michelangelo": 43,
+    "Fábio": 47
+  },
+  "parceiras": {
+    "Conecta": 105,
+    "Start": 91,
+    "PSC Alpitel": 3
+  },
+  "centro_mapa": {
+    "latitude": -23.56847495748744,
+    "longitude": -46.573800269849244
+  },
+  "arquivos": [
+    "README.md",
+    "dados_projetos_filtrado.csv",
+    "gerar_mapa.py",
+    "hoje_28-05-2026.xlsx",
+    "index.html",
+    "mapa_projetos.html",
+    "requirements.txt",
+    "resumo_mapa.json"
+  ]
+}
